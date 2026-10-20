@@ -315,3 +315,14 @@ You are free to use, modify, and distribute these workflows in personal and comm
 ---
 
 *Maintained with ❤️ by [William Ayadi](https://www.triggerworkflow.com) — if this repo saved you time, a ⭐ helps others find it.*
+
+---
+
+## 🛡️ Production Guides — keep your workflows alive after deploy
+
+Templates get you running; production keeps you honest. Free browser-only tools and field guides (no uploads, no accounts):
+
+- **Free Workflow Audit** — 5 silent-killer checks on your exported JSON: https://tools.triggerworkflow.com/free-audit
+- **Free Error Lookup** — plain-English fixes for any n8n error: https://tools.triggerworkflow.com/free
+- **Guides:** [Debug silent webhook failures](https://tools.triggerworkflow.com/blog/debug-n8n-webhooks-silent-failures) · [Production checklist (5 rules)](https://tools.triggerworkflow.com/blog/n8n-production-checklist-5-rules) · [Workflow not running? 6-stage fix](https://tools.triggerworkflow.com/blog/n8n-workflow-not-running) · [Webhook not firing? 7 ranked fixes](https://tools.triggerworkflow.com/blog/n8n-webhook-not-firing) · [Error codes explained](https://tools.triggerworkflow.com/blog/n8n-error-codes-explained) · [Queue mode traps](https://tools.triggerworkflow.com/blog/n8n-queue-mode-setup) · [3-layer monitoring](https://tools.triggerworkflow.com/blog/n8n-workflow-monitoring) · [Backup & disaster recovery](https://tools.triggerworkflow.com/blog/n8n-backup-disaster-recovery) · [Zapier → n8n migration](https://tools.triggerworkflow.com/blog/migrate-zapier-to-n8n) · [n8n vs Make vs Zapier 2026](https://tools.triggerworkflow.com/blog/n8n-vs-make-vs-zapier-2026)
+
