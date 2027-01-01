@@ -21,4 +21,4 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-*Add your contribution entry here when submitting a PR.*
+- Check meter continuity between two copier billing exports without connecting an external service.

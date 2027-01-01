@@ -196,6 +196,23 @@ Reads scheduled posts from a Google Sheet and publishes to multiple platforms at
 
 ---
 
+### 13. Check Meter Continuity Between Two Copier Billing Exports
+
+Help office managers check how copier readings carry over from one billing period to the next before reviewing an invoice.
+
+**What it does:**
+- Compare two local CSV snapshots using a stable device position and meter channel.
+- Separate a gap in usage from a replacement, a missing reading or an estimate.
+- Download detailed decisions and a separate count without device identifiers.
+
+**Credentials required:** None. Run manually on your own n8n instance.  
+**n8n version:** 2.49.7 tested  
+
+📥 **[Download JSON](workflows/small-business/check-meter-continuity.json)**  
+📖 **[Full Tutorial → Preparing readings and checking results](https://github.com/DarkSpike83/beyondforge-workflow-examples/blob/main/billing-evidence/meters/README.md)**
+
+---
+
 ## 🐛 Error Fixes
 
 These are companion workflows that demonstrate the fix for common n8n errors — importable and runnable so you can see the solution working before applying it.
